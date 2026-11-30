@@ -36,29 +36,6 @@
     line-height: 1.2;
 }
 
-.observances > .container > h2 {
-    margin-bottom: 0.35rem;
-}
-
-.observance-year {
-    margin-bottom: 1.75rem;
-    color: #36614f;
-    font-size: 1.1rem;
-    font-weight: 600;
-}
-
-#launch-news {
-    scroll-margin-top: 7rem;
-}
-
-.company-news-title {
-    position: relative;
-    margin-bottom: 1.5rem;
-    color: var(--white);
-    font-size: clamp(1.7rem, 4vw, 2.55rem);
-    line-height: 1.2;
-}
-
 .observances > .container {
     max-width: 64rem;
 }
@@ -278,4 +255,41 @@ body:has(.observance-dialog[open]) {
     .observance-card:is(:hover, :focus-within) {
         transform: none;
     }
+}
+
+.news-pages {
+    padding: clamp(2.5rem, 6vw, 5rem) 0;
+    background: #f3f8f6;
+}
+
+.news-pages .container {
+    max-width: 64rem;
+}
+
+.news-page-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+    gap: 1rem;
+}
+
+.news-page-card {
+    display: grid;
+    align-content: start;
+    gap: 0.65rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid #d4e5dd;
+    border-radius: 1rem;
+    background: var(--white);
+    color: #153d31;
+    text-decoration: none;
+    box-shadow: 0 8px 24px #163c3010;
+}
+
+.news-page-card:is(:hover, :focus-visible) {
+    border-color: #36614f;
+}
+
+.news-page-card span {
+    color: #245b47;
+    font-weight: 700;
 }

@@ -34,8 +34,16 @@
   </url>
   <url>
     <loc>https://www.ans-siti.com/pages/news.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ans-siti.com/news/company/</loc>
+    <lastmod>2026-11-30</lastmod>
     <image:image><image:loc>https://www.ans-siti.com/images/lanuch.ans-siti.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.ans-siti.com/news/updates/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://www.ans-siti.com/pages/contact.html</loc>
