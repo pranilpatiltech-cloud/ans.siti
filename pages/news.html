@@ -38,7 +38,7 @@
     </script>
     <link rel="stylesheet" href="../css/styles.css">
     <link rel="stylesheet" href="../css/pages.css">
-    <link rel="stylesheet" href="../css/news-observances.css?v=83d0e6c">
+    <link rel="stylesheet" href="../css/news-observances.css?v=sections-2026">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:image" content="https://www.ans-siti.com/images/lanuch.ans-siti.jpg">
@@ -88,13 +88,17 @@
         <div class="container">
             <h1>News & Updates</h1>
             <p>Stay informed about our latest achievements, research, and activities</p>
-            <a class="observance-jump" href="#observances-2026">2026 Celebrations &amp; Observances <span aria-hidden="true">↓</span></a>
+            <nav class="news-section-nav" aria-label="On this page">
+                <a class="observance-jump" href="#observances-2026">Updates <span aria-hidden="true">↓</span></a>
+                <a class="observance-jump" href="#launch-news">News <span aria-hidden="true">↓</span></a>
+            </nav>
         </div>
     </section>
 
     <section class="observances" id="observances-2026" aria-labelledby="observances-title">
         <div class="container">
-            <h2 id="observances-title">2026 Celebrations &amp; Observances</h2>
+            <h2 id="observances-title">Updates</h2>
+            <p class="observance-year">2026 Celebrations &amp; Observances</p>
             <div class="observance-grid">
                 <article class="observance-card">
                     <a class="observance-link" href="../images/news/world-environment-day-2026.webp" aria-labelledby="world-environment-day-title">
@@ -186,7 +190,7 @@
     <!-- ═══════════════════════════════════════════════════════════
          OFFICIAL LAUNCH FEATURE SECTION
     ════════════════════════════════════════════════════════════════ -->
-    <section class="launch-section" id="launch-news" aria-label="Official Launch at IIT Dharwad">
+    <section class="launch-section" id="launch-news" aria-labelledby="company-news-title">
 
         <!-- Ambient grid + particles -->
         <div class="launch-bg-grid" aria-hidden="true"></div>
@@ -196,6 +200,7 @@
         </div>
 
         <div class="container">
+            <h2 class="company-news-title" id="company-news-title">News</h2>
 
             <!-- ── Animated Badges ── -->
             <div class="launch-badges" data-launch-reveal>
@@ -231,7 +236,7 @@
 
                 <!-- Right: Content -->
                 <div class="launch-content" data-launch-slide="right">
-                    <h2 class="launch-title">Official Launch at<br><span class="launch-title-accent">IIT Dharwad</span></h2>
+                    <h3 class="launch-title">Official Launch at<br><span class="launch-title-accent">IIT Dharwad</span></h3>
                     <p class="launch-subtitle">
                         ANS–SITI Pvt. Ltd. officially launched at IIT Dharwad, marking a significant milestone in our journey to democratize sustainable construction. Incubated at one of India's premier technology institutions, we stand at the cutting edge of infrastructure innovation.
                     </p>
@@ -260,7 +265,7 @@
 
             <!-- ── Achievement Cards ── -->
             <div class="launch-achieve-wrap" data-launch-reveal>
-                <h3 class="launch-sub-heading">✨ Key Highlights</h3>
+                <h4 class="launch-sub-heading">✨ Key Highlights</h4>
                 <div class="launch-achieve-grid">
                     <div class="launch-achieve-card" data-delay="0">
                         <div class="lac-icon">🔬</div>
@@ -297,7 +302,7 @@
 
             <!-- ── Innovation Timeline ── -->
             <div class="launch-timeline-wrap" data-launch-reveal>
-                <h3 class="launch-sub-heading">🛤️ Our Journey</h3>
+                <h4 class="launch-sub-heading">🛤️ Our Journey</h4>
                 <div class="launch-timeline">
                     <div class="lt-item" data-delay="0">
                         <div class="lt-dot"><span>💡</span></div>
