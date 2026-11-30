@@ -22,8 +22,9 @@ if (observanceGrid && typeof observanceDialog?.showModal === 'function') {
         event.preventDefault();
 
         const preview = link.querySelector('img');
-        const date = link.querySelector('time');
-        const caption = link.closest('.observance-card').querySelector('.observance-caption');
+        const card = link.closest('.observance-card');
+        const date = card.querySelector('time');
+        const caption = card.querySelector('.observance-caption');
 
         dialogImage.src = link.href;
         dialogImage.alt = preview.alt;
@@ -31,7 +32,7 @@ if (observanceGrid && typeof observanceDialog?.showModal === 'function') {
         dialogImage.height = Number(preview.getAttribute('height'));
         dialogDate.dateTime = date.dateTime;
         dialogDate.textContent = date.textContent;
-        dialogTitle.textContent = link.querySelector('h3').textContent;
+        dialogTitle.textContent = card.querySelector('h3').textContent;
         dialogCaption.replaceChildren(caption.content.cloneNode(true));
         observanceDialog.showModal();
     });
